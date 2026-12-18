@@ -1,0 +1,46 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "all-dictionaries",
+  "title": "All Dictionaries",
+  "description": "Look a word up in every dictionary enabled in macOS Dictionary at once, with pronunciation and lookup of the selected text.",
+  "icon": "icon.png",
+  "author": "cyNew",
+  "license": "MIT",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity"
+  ],
+  "commands": [
+    {
+      "name": "lookup",
+      "title": "Define Word",
+      "subtitle": "All Dictionaries",
+      "description": "Show definitions from every enabled macOS dictionary.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "word",
+          "type": "text",
+          "placeholder": "Word",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "scripts": {
+    "build:helper": "sh scripts/build-helper.sh",
+    "build": "ray build -e dist -o dist",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  },
+  "dependencies": {
+    "@raycast/api": "^2.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
